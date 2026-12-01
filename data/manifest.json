@@ -1,0 +1,115 @@
+{
+  "title": "Metro Vancouver School Zones Map · 大温五区学区交互地图",
+  "totalSchools": 378,
+  "districts": [
+    {
+      "id": "SD39",
+      "name": "Vancouver (SD39)",
+      "short": "Vancouver",
+      "cn": "温哥华",
+      "color": "#0F766E",
+      "center": [
+        49.248,
+        -123.122
+      ],
+      "zoom": 12.1,
+      "hasMiddle": false,
+      "gradRate": 93.4,
+      "counts": {
+        "total": 91,
+        "secondary": 18,
+        "middle": 0,
+        "elementary": 73
+      },
+      "file": "data/SD39.json"
+    },
+    {
+      "id": "SD41",
+      "name": "Burnaby (SD41)",
+      "short": "Burnaby",
+      "cn": "本拿比",
+      "color": "#1E3A8A",
+      "center": [
+        49.248,
+        -122.978
+      ],
+      "zoom": 12.4,
+      "hasMiddle": false,
+      "gradRate": 95.4,
+      "counts": {
+        "total": 49,
+        "secondary": 8,
+        "middle": 0,
+        "elementary": 41
+      },
+      "file": "data/SD41.json"
+    },
+    {
+      "id": "SD43",
+      "name": "Coquitlam / Tri-Cities (SD43)",
+      "short": "Coquitlam",
+      "cn": "高贵林三联市",
+      "color": "#334155",
+      "center": [
+        49.276,
+        -122.815
+      ],
+      "zoom": 12.0,
+      "hasMiddle": true,
+      "gradRate": 97.3,
+      "counts": {
+        "total": 69,
+        "secondary": 8,
+        "middle": 14,
+        "elementary": 47
+      },
+      "file": "data/SD43.json"
+    },
+    {
+      "id": "SD38",
+      "name": "Richmond (SD38)",
+      "short": "Richmond",
+      "cn": "列治文",
+      "color": "#B45309",
+      "center": [
+        49.163,
+        -123.118
+      ],
+      "zoom": 12.1,
+      "hasMiddle": false,
+      "gradRate": 98.7,
+      "counts": {
+        "total": 48,
+        "secondary": 10,
+        "middle": 0,
+        "elementary": 38
+      },
+      "file": "data/SD38.json"
+    },
+    {
+      "id": "SD36",
+      "name": "Surrey / White Rock (SD36)",
+      "short": "Surrey",
+      "cn": "素里 / 白石",
+      "color": "#7C2D12",
+      "center": [
+        49.115,
+        -122.815
+      ],
+      "zoom": 11.4,
+      "hasMiddle": false,
+      "gradRate": 93.7,
+      "counts": {
+        "total": 121,
+        "secondary": 21,
+        "middle": 0,
+        "elementary": 100
+      },
+      "file": "data/SD36.json"
+    }
+  ],
+  "ratings": {
+    "bc": "BC 教育部开放数据（高中 2024/25 省毕业统考 + 6 年毕业率；初小 2025/26 FSA 省统考）",
+    "fraser": "Fraser Institute 榜单（小学 2026 最新报告 / 1,032 校；高中 2018–19 末次报告 / 252 校，2019 后停更；初中无排名）"
+  }
+}
